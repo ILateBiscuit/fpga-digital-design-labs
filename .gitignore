@@ -1,0 +1,23 @@
+# Quartus generated directories
+**/db/**
+**/incremental_db/**
+**/output_files/**
+**/greybox_tmp/**
+
+# Quartus generated reports and temporary files
+*.rpt
+*.summary
+*.done
+*.smsg
+*.jdi
+*.qws
+*.bak
+*.sof
+*.pof
+*.jam
+*.cdf
+
+# OS/editor files
+Thumbs.db
+.DS_Store
+.vscode/
